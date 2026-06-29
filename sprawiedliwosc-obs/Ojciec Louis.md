@@ -1,0 +1,3 @@
+ksiądz mieszkający w [[Pennerley]] Bardzo zaufany człowiek społeczności, mieszkańcy bardzo mu ufają, przewodzi on nimi i kieruje wioską na nieobecność lorda. Wie też stosunkowo dużo o jego interesach, ale jest mu bardzo lojalny. Wzamian za te dary otrzymał od niego dar długowieczności. 
+
+Jest świadomy że [[Johnatan Barley]] coś kombinuje i chce mu przeszkodzić zanim zrobi się nieprzyjemnie. Rozpowiada on plotki na temat Johnatana, że oszalał, że chce skrzywdzić mieszkańców, ale może jego dusz jest jeszcze do odzyskania. Planuje Wraz z w osiłkami [[Robert Clark]], karczmarzem i [[Benson Neal]], rybakiem. Odwiedzić Johnatana w jego domu, pobić go brutalnie, połamać nogi i uniemożliwić jakąkolwiek możliwość realizacji jakiegokolwiek planu.
